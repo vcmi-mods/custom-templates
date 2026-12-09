@@ -23,7 +23,9 @@
 					"wood" : 1,
 					"ore" : 1
 				},
-				"terrainTypes" : [ "dirt" ],
+				"terrainTypes" : [
+					"dirt"
+				],
 				"treasure" : [
 					{
 						"min" : 7500,

@@ -55,7 +55,7 @@
 						"pandorasBox"
 					],
 					"bannedObjects" : {
-						"core:prison": true,
+						"core:prison" : true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
