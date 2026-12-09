@@ -24,7 +24,7 @@
 					"wood" : 1,
 					"ore" : 1
 				},
-				"terrain" : "dirt",
+				"terrainTypes" : [ "dirt" ],
 				"treasure" : [
 					{
 						"min" : 7500,

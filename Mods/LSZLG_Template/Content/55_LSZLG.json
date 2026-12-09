@@ -783,7 +783,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"mines" : {
 					"gold" : 2,
@@ -817,7 +817,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49
@@ -828,7 +828,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49
@@ -839,7 +839,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49
@@ -850,7 +850,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49
@@ -861,7 +861,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49
@@ -872,7 +872,7 @@
 				"size" : 20,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
 				"minesLikeZone" : 49,
 				"treasureLikeZone" : 49

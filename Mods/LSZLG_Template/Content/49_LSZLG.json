@@ -52,10 +52,10 @@
 				],
 				"customObjects" : {
 					"bannedCategories" : [
-						"pandorasBox",
-						"hero"
+						"pandorasBox"
 					],
 					"bannedObjects" : {
+						"core:prison": true,
 						"core:dragonUtopia" : true,
 						"core:seerHut" : true,
 						"core:randomArtifactRelic" : true,
@@ -794,9 +794,8 @@
 				"monsters" : "strong",
 				"forcedLevel" : "surface",
 				"neutralTowns" : {
-					"fortresses" : 1
+					"castles" : 1
 				},
-				"terrain" : "magicMeadow",
 				"mines" : {
 					"gold" : 3,
 					"gems" : 2,

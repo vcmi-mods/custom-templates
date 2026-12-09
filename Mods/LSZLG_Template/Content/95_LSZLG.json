@@ -1314,7 +1314,7 @@
 				"size" : 15,
 				"monsters" : "strong",
 				"neutralTowns" : {
-					"fortress" : 1
+					"castles" : 1
 				},
 				"mines" : {
 					"gold" : 2,
