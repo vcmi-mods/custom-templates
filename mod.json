@@ -9,9 +9,9 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.0.10"	   : [
-		"LSZLG updated to 1.2: templates rebuilt around one cluster per level, deeper levels are now reachable and populated",
-		"LSZLG: added 45_LSZLG_BIOMES" 
+		"1.0.10" : [
+			"LSZLG updated to 1.2: templates rebuilt around one cluster per level, deeper levels are now reachable and populated",
+			"LSZLG: added 45_LSZLG_BIOMES"
 		],
 		"1.0.9" : [
 			"Added Standard Template Tuning"
