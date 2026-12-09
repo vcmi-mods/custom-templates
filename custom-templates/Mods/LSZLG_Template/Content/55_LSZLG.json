@@ -159,7 +159,7 @@
                     ]
                 },
                 "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong",
-                "neutralTowns": { "fortresses": 1 },
+                "neutralTowns": { "castles": 1 },
                 "mines": { "gold": 2, "gems": 1, "crystal": 1, "sulfur": 1, "mercury": 1 },
                 "treasure" : [
                     {"min" : 40000, "max": 60000, "density": 1},
@@ -168,12 +168,12 @@
                 ]
             },
 
-            "50": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
-            "51": { "type": "junction", "forcedLevel": "surface", "size": 15, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
-            "52": { "type": "junction", "forcedLevel": "underground", "size": 15, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
-            "53": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
-            "54": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
-            "55": { "type": "junction", "forcedLevel": "automatic", "size": 20, "monsters": "strong", "neutralTowns": { "fortresses": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 }
+            "50": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
+            "51": { "type": "junction", "forcedLevel": "surface", "size": 15, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
+            "52": { "type": "junction", "forcedLevel": "underground", "size": 15, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
+            "53": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
+            "54": { "type": "junction", "forcedLevel": "automatic", "size": 15, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 },
+            "55": { "type": "junction", "forcedLevel": "automatic", "size": 20, "monsters": "strong", "neutralTowns": { "castles": 1 }, "minesLikeZone": 49, "treasureLikeZone": 49 }
         },
         "connections": [
             { "a": "11", "b": "21", "guard": 8000, "road": "random" },
