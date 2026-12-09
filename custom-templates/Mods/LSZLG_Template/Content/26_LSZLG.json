@@ -37,6 +37,11 @@
 			"25": { "type": "junction", "size": 25, "monsters": "strong", "forcedLevel": "underground", "mines": {"gold": 1}, 
 					"treasure" : [ {"min" : 30000, "max": 50000, "density": 1}, {"min" : 10000, "max": 15000, "density": 6} ],
 					"customObjects": { 
+						"commonObjects": [
+							{ "type": "dragonUtopia", "rmg": { "value": 25000, "rarity": 100, "zoneLimit": 6 } },
+							{ "type": "randomArtifactRelic", "rmg": { "value": 22000, "rarity": 100, "zoneLimit": 6 } },
+							{ "type": "libraryOfEnlightenment", "rmg": { "value": 15000, "rarity": 100, "zoneLimit": 4 } }
+						],
 						"bannedCategories": ["dwelling"]
 					}	},
 			"26": { "type": "junction", "size": 25, "monsters": "strong", "forcedLevel": "underground", "minesLikeZone": 25, "treasureLikeZone": 25, "customObjectsLikeZone": 25}
