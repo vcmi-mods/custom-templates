@@ -312,6 +312,32 @@
 					}
 				],
 				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "dragonUtopia",
+							"rmg" : {
+								"value" : 25000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"value" : 22000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "libraryOfEnlightenment",
+							"rmg" : {
+								"value" : 15000,
+								"rarity" : 100,
+								"zoneLimit" : 4
+							}
+						}
+					],
 					"bannedCategories" : [
 						"dwelling"
 					]

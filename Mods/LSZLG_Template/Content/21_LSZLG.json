@@ -131,6 +131,34 @@
 				"customObjectsLikeZone" : 1
 			},
 			"9" : {
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "dragonUtopia",
+							"rmg" : {
+								"value" : 25000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"value" : 22000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "libraryOfEnlightenment",
+							"rmg" : {
+								"value" : 15000,
+								"rarity" : 100,
+								"zoneLimit" : 4
+							}
+						}
+					]
+				},
 				"type" : "treasure",
 				"size" : 15,
 				"terrainTypes" : [
@@ -236,6 +264,34 @@
 				"treasureLikeZone" : 9
 			},
 			"17" : {
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "dragonUtopia",
+							"rmg" : {
+								"value" : 25000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"value" : 22000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "libraryOfEnlightenment",
+							"rmg" : {
+								"value" : 15000,
+								"rarity" : 100,
+								"zoneLimit" : 4
+							}
+						}
+					]
+				},
 				"type" : "junction",
 				"size" : 15,
 				"forcedLevel" : "underground",
@@ -270,6 +326,34 @@
 				]
 			},
 			"18" : {
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "dragonUtopia",
+							"rmg" : {
+								"value" : 25000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"value" : 22000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "libraryOfEnlightenment",
+							"rmg" : {
+								"value" : 15000,
+								"rarity" : 100,
+								"zoneLimit" : 4
+							}
+						}
+					]
+				},
 				"type" : "junction",
 				"size" : 15,
 				"forcedLevel" : "underground",
@@ -324,6 +408,34 @@
 				"treasureLikeZone" : 18
 			},
 			"21" : {
+				"customObjects" : {
+					"commonObjects" : [
+						{
+							"type" : "dragonUtopia",
+							"rmg" : {
+								"value" : 25000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "randomArtifactRelic",
+							"rmg" : {
+								"value" : 22000,
+								"rarity" : 100,
+								"zoneLimit" : 6
+							}
+						},
+						{
+							"type" : "libraryOfEnlightenment",
+							"rmg" : {
+								"value" : 15000,
+								"rarity" : 100,
+								"zoneLimit" : 4
+							}
+						}
+					]
+				},
 				"type" : "treasure",
 				"size" : 20,
 				"neutralTowns" : {
